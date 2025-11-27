@@ -1,0 +1,1 @@
+Add icons (192x192, 512x512) into frontend/public/icons or adjust manifest.
